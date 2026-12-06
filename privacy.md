@@ -5,83 +5,97 @@ permalink: /privacy/
 
 # Privacy Policy for Private BlurCam
 
-**Last updated: March 2026**
+**Last updated: December 2026**
 
-Private BlurCam respects your privacy. The app is designed to protect privacy in photos and videos using on-device processing for camera capture, face detection, blur rendering, metadata removal, and voice protection.
+Private BlurCam is an offline camera. It blurs faces on your iPhone, saves only the blurred result, and sends nothing to us or to anyone else.
 
-## On-Device Video Processing
+## The short version
 
-All video processing—including face detection, face blur, metadata stripping, and voice pitch modification—is performed locally on your device using Apple's Vision framework and Metal technology.
+- We collect no data. None.
+- Everything is processed on your iPhone. Nothing is uploaded.
+- The app contains no analytics, no advertising, no tracking and no third-party SDKs.
+- There is no account, no sign-up and no email.
+- The app never asks for your location.
+- No unblurred original of your video or photo is ever saved.
 
-**Your camera media is processed on your device.** Private BlurCam does not upload your photos or videos to a server for AI processing.
+## Data we collect
 
-## Data Collection
+None. Private BlurCam does not collect, store, sell or share:
 
-Private BlurCam does not collect, store, or sell your photos, videos, face data, voice recordings, creator media, or personal notes.
-
-The app does NOT collect:
-
-- Videos or photos
-- Personal information
-- Creator media or private notes
-- Location data
+- Photos or videos
 - Face data or biometric information
 - Voice recordings
+- Location
+- Contacts, identifiers or device information
+- Usage data, app events or analytics
 
-## How We Use Apple's Vision Framework
+We run no servers. There is nowhere for your data to go.
 
-Private BlurCam uses Apple's on-device Vision framework to:
-- Detect faces in video frames (processed locally, not stored)
-- Apply blur effects to detected face regions
-- All face detection happens in real-time on your device
+## Everything happens on your iPhone
 
-No face data, biometric information, or video content is collected, stored, or transmitted.
+Face detection, face blur, voice disguise and metadata removal all run on your device, using on-device models and Apple's own frameworks. Recording, blurring and saving work in airplane mode.
 
-## Third-Party Services and App Events
+The app finds where a face is in each frame so it can cover it. It does not recognise who the person is, and it keeps no face templates or biometric profiles. Face positions exist only in memory while the camera is running.
 
-App Store purchases and subscription management are handled by Apple. The app may also include third-party app event or advertising attribution technology, such as Meta/Facebook App Events, to measure installs, app opens, and subscription purchase events for marketing performance.
+## No original is kept
 
-These services are not used to upload or process your photos, videos, face data, voice recordings, creator media, or private notes. Any third-party SDK use must be reflected in the App Store privacy nutrition labels and governed by the third party's privacy terms.
+Faces are blurred before anything is written to storage. Only the blurred video or photo is saved. Private BlurCam does not create or keep an unblurred recording, so there is no clear original on your phone, in a backup or anywhere else.
 
-## Internet Usage
+A face the camera does not detect is not blurred. Check each recording before you share it.
 
-Private BlurCam can function completely offline. An internet connection is not required for recording or processing.
+## Where your recordings go
 
-An internet connection may be used for:
-- App Store subscription validation (handled by Apple)
-- App install, app open, or purchase attribution events if marketing attribution is enabled
-- Optional crash reporting if explicitly enabled in a future version
+- Blurred videos and photos are saved to your Photos library, on your device.
+- If iCloud Photos is turned on, Apple syncs them like any other photo or video, under Apple's privacy policy. You control this in iOS Settings.
+- If saving to Photos fails, a blurred recovery copy is kept in the app's own folder on your device (Files > On My iPhone > Private BlurCam). You can delete it at any time.
+- Clear Metadata, on by default, removes location, time and device details from saved files.
 
-## Subscription and Payments
+Your settings and your subscription status are stored only on your device.
 
-Subscription management is handled entirely by Apple through the App Store. We do not collect or process payment information.
+## Permissions
 
-## Children's Privacy
+- **Camera:** to record video and take photos with faces blurred.
+- **Microphone:** only when you record video with sound.
+- **Photos (add only):** to save the blurred result. The app cannot read your existing photos.
 
-Private BlurCam does not knowingly collect personal information from children under the age of 13.
+The app does not request location, contacts, tracking or any other permission.
 
-Parents and guardians are responsible for monitoring children's use of the app and ensuring appropriate content is shared online.
+## Internet
 
-## Data Retention
+Private BlurCam does not need the internet to record, blur or save, and it makes no connections of its own to us or to any third party.
 
-Since we do not collect any data, there is no data retention policy needed.
+The only network activity comes from Apple: buying, restoring or checking a subscription is handled by the App Store. We never see your payment details, your Apple Account or your purchase history. If you start a recording with Siri or Shortcuts, Apple handles that request under its own privacy policy.
 
-Recorded videos are stored locally on your device only until you choose to save them to your Photos library or delete them.
+## Third parties
 
-## Your Rights
+There are none inside the app. Private BlurCam includes no third-party analytics, advertising, attribution or tracking code, and it sends no app events to anyone.
 
-You have full control over your data:
-- All processing happens on your device
-- You choose what to save or share
-- You can delete recordings at any time
-- No data is stored externally
+Apple may show us anonymous, aggregated statistics, such as download counts and crash reports, if you have chosen in iOS Settings to share them with app developers. These cannot identify you.
 
-## Changes to This Privacy Policy
+## Subscription and payments
 
-This privacy policy may be updated in the future. Any changes will be posted on this page.
+Private BlurCam Pro is sold and managed entirely by Apple through the App Store. We do not collect or process payment information.
+
+## This website
+
+This page is hosted on GitHub Pages. Like any web host, GitHub may log technical details such as IP addresses when the site is visited. The app itself never loads this site unless you tap a link to it.
+
+If you email us, we receive your email address and whatever you choose to write. We use it only to reply.
+
+## Children's privacy
+
+Private BlurCam does not collect personal information from anyone, including children under the age of 13.
+
+## Your control
+
+Because nothing leaves your device, you are in control of all of it: you choose what to record, save, share or delete. Deleting the app removes its settings and any recovery copies in its folder. Videos and photos already saved to your Photos library stay there until you delete them.
+
+## Changes to this policy
+
+If this policy changes, the new version will be posted on this page with a new date.
 
 ## Contact
 
-If you have any questions about this Privacy Policy, contact:
+Questions about this Privacy Policy:
 
 private.blur.cam@outlook.com
