@@ -77,6 +77,7 @@ permalink: /
 .pbc-demo-frame { justify-self: center; width: min(100%, 390px); padding: 10px; border-radius: 12px; background: linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.04)); box-shadow: 0 24px 70px rgba(0,0,0,.42); }
 .pbc-demo-image { display: block; width: 100%; max-height: 690px; object-fit: cover; object-position: top center; border-radius: 8px; background: #090817; }
 .pbc-shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
+.pbc-shot-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 720px; }
 .pbc-shot { overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
 .pbc-shot img { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; object-position: top center; }
 .pbc-shot div { padding: 16px; }
@@ -93,6 +94,7 @@ permalink: /
   .pbc-demo-frame { width: min(100%, 360px); }
   .pbc-demo-image { max-height: 640px; }
   .pbc-shot-grid { grid-template-columns: 1fr; }
+  .pbc-shot-grid.two { grid-template-columns: 1fr; }
   .pbc-photo { min-height: 250px; }
 }
 </style>
@@ -102,7 +104,7 @@ permalink: /
     <div class="pbc-wrap">
       <div class="pbc-kicker">Private camera for pseudonymous creators</div>
       <h1>Make polished content without giving away more than you choose.</h1>
-      <p>Private BlurCam helps creators record previews, collabs, behind-the-scenes clips, and private-channel media with faces hidden, offline processing, 4K export, voice protection, metadata removal, watermarking, and social-ready quality controls.</p>
+      <p>Private BlurCam helps creators record previews, collabs, behind-the-scenes clips, and private-channel media with faces hidden, offline processing, clean metadata, voice disguise, watermarking, and up to 4K video.</p>
       <div class="pbc-actions">
         <a class="pbc-button store" href="https://apps.apple.com/vn/app/private-blurcam/id6760446756">Available on App Store</a>
         <a class="pbc-button secondary" href="{{ site.baseurl }}/marketing/">See creator use cases</a>
@@ -133,7 +135,7 @@ permalink: /
     <div class="pbc-wrap">
       <div class="pbc-eyebrow">App screenshots</div>
       <h2>See the privacy workflow before you film.</h2>
-      <div class="pbc-shot-grid">
+      <div class="pbc-shot-grid two">
         <article class="pbc-shot">
           <img src="{{ site.baseurl }}/assets/screenshots/faces-stay-hidden.jpg" alt="Private BlurCam screenshot showing faces stay hidden while recording">
           <div>
@@ -146,13 +148,6 @@ permalink: /
           <div>
             <h3>Private by design</h3>
             <p>On-device processing helps avoid uploading raw creator media to a cloud blur service.</p>
-          </div>
-        </article>
-        <article class="pbc-shot">
-          <img src="{{ site.baseurl }}/assets/screenshots/4k-export.jpg" alt="Private BlurCam screenshot showing 4K export and video quality selector">
-          <div>
-            <h3>Ultra-sharp 4K export</h3>
-            <p>Pro resolution options support cleaner previews, promo edits, and higher-quality private-channel posts.</p>
           </div>
         </article>
       </div>
@@ -192,7 +187,7 @@ permalink: /
         <h2>Built for the moments a normal camera is too risky.</h2>
         <div class="pbc-feature-list">
           <div class="pbc-feature"><div class="pbc-icon">1</div><div><strong>Keep faces out of the file.</strong><br>Record in shared rooms, studios, events, hotels, or public spaces while faces are blurred in real time before saving.</div></div>
-          <div class="pbc-feature"><div class="pbc-icon">2</div><div><strong>Reduce location clues.</strong><br>Use Pro metadata controls before exporting clips that could otherwise reveal device, capture, or location details.</div></div>
+          <div class="pbc-feature"><div class="pbc-icon">2</div><div><strong>Keep location out of the file.</strong><br>Clear Metadata is free and on by default: saved videos and photos carry no location, time or device details.</div></div>
           <div class="pbc-feature"><div class="pbc-icon">3</div><div><strong>Protect the brand layer.</strong><br>Add a custom watermark, use higher resolution, tune sharpness and saturation, and keep quality stronger for social uploads.</div></div>
         </div>
       </div>
@@ -205,9 +200,9 @@ permalink: /
         <div class="pbc-eyebrow">Source-backed features</div>
         <h2>The app protects the capture pipeline, not just the edit afterward.</h2>
         <div class="pbc-feature-list">
-          <div class="pbc-feature"><div class="pbc-icon">✓</div><div><strong>Always-on face blur.</strong><br>The Settings screen states face blur is always enabled; photos and videos are automatically blurred.</div></div>
+          <div class="pbc-feature"><div class="pbc-icon">✓</div><div><strong>Always-on face blur.</strong><br>The Settings screen states face blur is always on for faces toward the camera, in photos and videos.</div></div>
           <div class="pbc-feature"><div class="pbc-icon">✓</div><div><strong>Protected-save receipt.</strong><br>After saving, the app confirms faces were blurred before saving and that no unblurred video was created or saved.</div></div>
-          <div class="pbc-feature"><div class="pbc-icon">✓</div><div><strong>Private by design.</strong><br>The in-app trust banner says on-device face blur with no media uploads or AI training.</div></div>
+          <div class="pbc-feature"><div class="pbc-icon">✓</div><div><strong>Private by design.</strong><br>The in-app safety card says it plainly: no uploads, no servers, no tracking. All processing happens on your iPhone.</div></div>
         </div>
       </div>
       <img class="pbc-photo" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1300&q=82" alt="Minimal private studio workspace with warm lighting">
@@ -221,15 +216,15 @@ permalink: /
       <div class="pbc-grid three">
         <article class="pbc-card">
           <h3>Real-time face blur</h3>
-          <p>Faces are blurred while filming, so collaborators, guests, mirrors, crowds, and background people are less likely to appear clearly in the saved file.</p>
+          <p>Faces are blurred while filming, so collaborators, guests, crowds, and background people are less likely to appear clearly in the saved file.</p>
         </article>
         <article class="pbc-card">
-          <h3>Metadata removal</h3>
-          <p>Pro exports can strip location and device details that creators often forget are hidden inside media files.</p>
+          <h3>Clear Metadata</h3>
+          <p>Free and on by default. Saved videos and photos carry no location, time or device details, the clues creators often forget are hidden inside media files.</p>
         </article>
         <article class="pbc-card">
-          <h3>Voice protection</h3>
-          <p>Mask narration or background voices when the clip needs personality without exposing a real-world voice identity.</p>
+          <h3>Voice Disguise</h3>
+          <p>With Pro, change how your voice sounds while your words stay clear. People who know you may still recognise it; mute to record no voice at all.</p>
         </article>
         <article class="pbc-card">
           <h3>Watermarking</h3>
@@ -237,11 +232,11 @@ permalink: /
         </article>
         <article class="pbc-card">
           <h3>High-quality export</h3>
-          <p>Pro unlocks Full HD, 2K, 4K, and a social quality option for sharper previews, promo clips, and private-channel posts.</p>
+          <p>Pro unlocks Full HD, 2K and 4K without the app's mark, plus Prevent Quality Loss for sharper previews, promo clips, and private-channel posts.</p>
         </article>
         <article class="pbc-card">
           <h3>Privacy receipt</h3>
-          <p>After saving, the app confirms which protections were active, including face blur, metadata removal, voice protection, and watermarking.</p>
+          <p>After saving, the app confirms which protections were active, including face blur, Clear Metadata, Voice Disguise, and watermarking.</p>
         </article>
       </div>
     </div>
@@ -258,11 +253,19 @@ permalink: /
         </article>
         <article class="pbc-card">
           <h3>Do clips upload for processing?</h3>
-          <p>No. Face detection, blur rendering, metadata removal, and voice protection are designed to run locally on your device.</p>
+          <p>No. Face detection, blur, Clear Metadata and Voice Disguise all run on your iPhone. The app has no servers, no analytics and no tracking, and recording, blurring and saving work in airplane mode.</p>
         </article>
         <article class="pbc-card">
           <h3>What is included in Free?</h3>
-          <p>Free includes basic face blur at 480p. Pro unlocks Full HD, 2K, 4K, metadata removal, voice protection, watermarking, Smooth Skin, and export controls.</p>
+          <p>Free includes real-time face blur for video and photos, Clear Metadata, and 480p video with a small "Private BlurCam" mark. Pro unlocks Full HD, 2K and 4K without the mark, Voice Disguise, Untraceable Mode, High face detection, four mask sizes, watermarking, Smooth Skin and Prevent Quality Loss.</p>
+        </article>
+        <article class="pbc-card">
+          <h3>What does it not hide?</h3>
+          <p>A face the camera does not detect is not blurred, so check each recording before you share it. Detection works best in good light. Tattoos, birthmarks, your room and other identifying details are not blurred.</p>
+        </article>
+        <article class="pbc-card">
+          <h3>What is new in 1.4?</h3>
+          <p>Steadier face detection and tracking, Voice Disguise, free Clear Metadata, a choice of detection level and mask size, and Siri shortcuts to start a blurred recording.</p>
         </article>
         <article class="pbc-card">
           <h3>How do I get help?</h3>
