@@ -74,11 +74,11 @@ permalink: /marketing/
 .pbc-proof strong { display: block; color: #fff; margin-bottom: 2px; }
 .pbc-proof span { color: rgba(247,251,249,.76); }
 .pbc-demo-frame { justify-self: center; width: min(100%, 390px); padding: 10px; border-radius: 12px; background: linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.04)); box-shadow: 0 24px 70px rgba(0,0,0,.42); }
-.pbc-demo-image { display: block; width: 100%; max-height: 690px; object-fit: cover; object-position: top center; border-radius: 8px; background: #090817; }
+.pbc-demo-image { display: block; width: 100%; height: auto; border-radius: 8px; background: #090817; }
 .pbc-shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
 .pbc-shot-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 720px; }
 .pbc-shot { overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
-.pbc-shot img { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; object-position: top center; }
+.pbc-shot img { display: block; width: 100%; aspect-ratio: 1206 / 2622; object-fit: cover; object-position: top center; }
 .pbc-shot div { padding: 16px; }
 .pbc-shot h3 { margin: 0 0 6px; font-size: 1.02rem; }
 .pbc-shot p { margin: 0; color: var(--muted); font-size: .95rem; }
@@ -94,7 +94,7 @@ permalink: /marketing/
   .pbc-grid.two, .pbc-grid.three { grid-template-columns: 1fr; }
   .pbc-demo-intro { grid-template-columns: 1fr; }
   .pbc-demo-frame { width: min(100%, 360px); }
-  .pbc-demo-image { max-height: 640px; }
+
   .pbc-shot-grid { grid-template-columns: 1fr; }
   .pbc-shot-grid.two { grid-template-columns: 1fr; }
   .pbc-photo { min-height: 250px; }
@@ -129,7 +129,7 @@ permalink: /marketing/
         </div>
       </div>
       <figure class="pbc-demo-frame">
-        <img class="pbc-demo-image" src="{{ site.baseurl }}/assets/screenshots/zero-originals-demo.jpg" alt="Private BlurCam demo showing real-time face blurring with zero originals stored">
+        <img class="pbc-demo-image" src="{{ site.baseurl }}/assets/screenshots/film-without-your-face.jpg" alt="Private BlurCam recording a creator on her home set, her face blurred live">
       </figure>
     </div>
   </section>
@@ -138,19 +138,47 @@ permalink: /marketing/
     <div class="pbc-wrap">
       <div class="pbc-eyebrow">Screenshots</div>
       <h2>The app is built around the exact risks creators care about.</h2>
-      <div class="pbc-shot-grid two">
+      <div class="pbc-shot-grid">
         <article class="pbc-shot">
-          <img src="{{ site.baseurl }}/assets/screenshots/private-by-design.jpg" alt="Private BlurCam screenshot showing private by design and processed on your device">
+          <img src="{{ site.baseurl }}/assets/screenshots/partner-face-too.jpg" alt="Private BlurCam screenshot: Two people on a sofa, both faces blurred while recording" loading="lazy">
           <div>
-            <h3>Private by design</h3>
-            <p>Process creator media on-device with no cloud blur workflow for raw source clips.</p>
+            <h3>Your partner's face too</h3>
+            <p>Every detected face gets its own mask, so collaborators stay covered as well as you.</p>
           </div>
         </article>
         <article class="pbc-shot">
-          <img src="{{ site.baseurl }}/assets/screenshots/faces-stay-hidden.jpg" alt="Private BlurCam screenshot showing faces hidden during video capture">
+          <img src="{{ site.baseurl }}/assets/screenshots/lying-down-selfie.jpg" alt="Private BlurCam screenshot: A selfie taken lying on a bed, face blurred while recording" loading="lazy">
           <div>
-            <h3>Faces stay hidden</h3>
-            <p>Film groups, rooms, and shared spaces while faces are blurred before saving.</p>
+            <h3>Film the way you really film</h3>
+            <p>Selfies taken lying down are covered, whichever way you hold the phone.</p>
+          </div>
+        </article>
+        <article class="pbc-shot">
+          <img src="{{ site.baseurl }}/assets/screenshots/mask-sizes.jpg" alt="Private BlurCam screenshot: The same scene with a Compact mask and an Extra large mask" loading="lazy">
+          <div>
+            <h3>Choose how much to cover</h3>
+            <p>With Pro, pick one of four mask sizes, from Compact to Extra large.</p>
+          </div>
+        </article>
+        <article class="pbc-shot">
+          <img src="{{ site.baseurl }}/assets/screenshots/no-clear-original.jpg" alt="Private BlurCam screenshot: The privacy receipt shown after saving a recording" loading="lazy">
+          <div>
+            <h3>No clear original. Ever.</h3>
+            <p>Only the blurred video is saved to your phone, and the receipt confirms what was applied.</p>
+          </div>
+        </article>
+        <article class="pbc-shot">
+          <img src="{{ site.baseurl }}/assets/screenshots/voice-disguise.jpg" alt="Private BlurCam screenshot: Recording with the Voice disguise chip shown" loading="lazy">
+          <div>
+            <h3>Change how your voice sounds</h3>
+            <p>With Pro, Voice Disguise changes how your voice sounds while your words stay clear.</p>
+          </div>
+        </article>
+        <article class="pbc-shot">
+          <img src="{{ site.baseurl }}/assets/screenshots/clear-metadata-4k.jpg" alt="Private BlurCam screenshot: Settings with Clear Metadata on and 4K selected" loading="lazy">
+          <div>
+            <h3>Your location isn't in the file</h3>
+            <p>Clear Metadata is free and on by default. Pro records up to 4K.</p>
           </div>
         </article>
       </div>
